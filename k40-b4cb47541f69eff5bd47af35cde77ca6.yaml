@@ -11,46 +11,12 @@ log-level: warning
 mixed-port: 7890
 mode: rule
 proxies:
-- cipher: aes-256-gcm
-  name: '美国(独立思维) #150'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.99.82.154
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 美国(独立思维) (22)
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 176.126.194.16
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '美国(独立思维) #12'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.61
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 美国(独立思维) (25)
+  client-fingerprint: chrome
+  name: 美国(独立思维) (71)
   port: 1270
-  server: 176.126.194.26
+  server: 173.232.182.125
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -74,78 +40,53 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-256-gcm
-  name: '美国(独立思维) #109'
+  name: 美国(独立思维) (13)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.68.134.139
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 美国(独立思维) (23)
-  port: 11371
-  server: 176.126.194.42
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 美国(独立思维) (32)
-  port: 1270
-  server: 158.173.4.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '美国(独立思维) #69'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.62.121
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '美国(独立思维) #146'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.36.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 美国(独立思维) (7)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
+  server: 202.50.253.29
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '美国(独立思维) #174'
+  name: 意大利(独立思维)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.91.106.186
+  server: 202.50.253.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '美国(独立思维) #78'
+  name: '美国(独立思维) #102'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 139.64.164.90
+  server: 216.106.178.230
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: '美国(独立思维) #6'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.27
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '美国(独立思维) #12'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.61
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 美国(独立思维) (69)
+  name: 加拿大(独立思维) (5)
   port: 11371
-  server: 173.232.182.33
+  server: 178.93.212.132
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -161,74 +102,12 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 意大利(独立思维)
+  name: '美国(独立思维) #101'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.18
+  server: 149.88.105.198
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: '美国(独立思维) #15'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 76.9.109.72
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '美国(独立思维) #168'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 68.67.199.216
-  type: ss
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '美国(独立思维) #13'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: '美国(独立思维) #200'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 68.233.32.20
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 美国(独立思维) (10)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.119
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '美国(独立思维) #6'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 2999
-  server: 202.50.253.27
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 美国(独立思维) (40)
-  port: 1270
-  server: 176.126.194.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
   name: 美国(独立思维) (6)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -238,92 +117,20 @@ proxies:
   tls: false
   type: ss
   udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 美国(独立思维) (15)
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 185.122.130.25
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 新加坡(独立思维)
-  port: 1270
-  server: 158.173.142.208
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 加拿大(独立思维) (5)
-  port: 11371
-  server: 178.93.212.132
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 美国(独立思维) (14)
+  name: '美国(独立思维) #115'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 2999
-  server: 202.50.253.108
-  skip-cert-verify: false
-  tls: false
+  port: 19999
+  server: 38.114.121.171
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 美国(独立思维) (19)
-  port: 11371
-  server: 176.126.194.24
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: '美国(独立思维) #150'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.99.82.154
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 美国(独立思维) (71)
-  port: 1270
-  server: 173.232.182.125
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '美国(独立思维) #4'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 202.50.253.133
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 美国(独立思维) (5)
@@ -340,6 +147,47 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-256-gcm
+  name: '美国(独立思维) #109'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.68.134.139
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '美国(独立思维) #15'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.72
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 美国(独立思维) (19)
+  port: 11371
+  server: 176.126.194.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 美国(独立思维) (15)
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 185.122.130.25
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
   name: 美国(独立思维) (11)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -348,120 +196,402 @@ proxies:
   tls: false
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: '新加坡(独立思维) #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '美国(独立思维) #146'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.36.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 美国(独立思维) (10)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.119
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 美国(独立思维) (97)
+  port: 1270
+  server: 173.232.182.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '美国(独立思维) #201'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 66.163.125.62
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '美国(独立思维) #200'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 68.233.32.20
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '美国(独立思维) #78'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 139.64.164.90
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '美国(独立思维) #19'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.18
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 美国(独立思维) (40)
+  port: 1270
+  server: 176.126.194.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '美国(独立思维) #18'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.27
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 美国(独立思维) (122)
+  port: 11371
+  server: 76.9.109.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国(独立思维) (25)
+  port: 1270
+  server: 176.126.194.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '美国(独立思维) #174'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.106.186
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 美国(独立思维) (22)
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.16
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '美国(独立思维) #4'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 202.50.253.133
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: 美国(独立思维) (14)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.108
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 美国(独立思维) (23)
+  port: 11371
+  server: 176.126.194.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '美国(独立思维) #168'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 68.67.199.216
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 美国(独立思维) (7)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '美国(独立思维) #13'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 美国(独立思维) (85)
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.88
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: '美国(独立思维) #69'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.62.121
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 美国(独立思维) (32)
+  port: 1270
+  server: 158.173.4.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国(独立思维) (21)
+  port: 11371
+  server: 176.126.194.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国(独立思维) (69)
+  port: 11371
+  server: 173.232.182.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: 🚀 节点选择
   proxies:
   - K40-Boot
   - K40-Backup
-  - '美国(独立思维) #150'
-  - 美国(独立思维) (22)
-  - '美国(独立思维) #12'
-  - 美国(独立思维) (25)
-  - 美国(独立思维) (28)
-  - '美国(独立思维) #109'
-  - 美国(独立思维) (23)
-  - 美国(独立思维) (32)
-  - '美国(独立思维) #69'
-  - '美国(独立思维) #146'
-  - 美国(独立思维) (7)
-  - '美国(独立思维) #174'
-  - '美国(独立思维) #78'
-  - 美国(独立思维) (69)
-  - '美国(独立思维) #94'
-  - 意大利(独立思维)
-  - '美国(独立思维) #15'
-  - '美国(独立思维) #168'
-  - '美国(独立思维) #13'
-  - '美国(独立思维) #200'
-  - 美国(独立思维) (10)
-  - '美国(独立思维) #6'
-  - 美国(独立思维) (40)
-  - 美国(独立思维) (6)
-  - 美国(独立思维) (15)
-  - 新加坡(独立思维)
-  - 加拿大(独立思维) (5)
-  - 美国(独立思维) (14)
-  - 美国(独立思维) (19)
   - 美国(独立思维) (71)
-  - '美国(独立思维) #4'
+  - 美国(独立思维) (28)
+  - 美国(独立思维) (13)
+  - 意大利(独立思维)
+  - '美国(独立思维) #102'
+  - '美国(独立思维) #6'
+  - '美国(独立思维) #12'
+  - 加拿大(独立思维) (5)
+  - '美国(独立思维) #94'
+  - '美国(独立思维) #101'
+  - 美国(独立思维) (6)
+  - '美国(独立思维) #115'
+  - '美国(独立思维) #150'
   - 美国(独立思维) (5)
+  - '美国(独立思维) #109'
+  - '美国(独立思维) #15'
+  - 美国(独立思维) (19)
+  - 美国(独立思维) (15)
   - 美国(独立思维) (11)
+  - '新加坡(独立思维) #4'
+  - '美国(独立思维) #146'
+  - 美国(独立思维) (10)
+  - 美国(独立思维) (97)
+  - '美国(独立思维) #201'
+  - '美国(独立思维) #200'
+  - '美国(独立思维) #78'
+  - '美国(独立思维) #19'
+  - 美国(独立思维) (40)
+  - '美国(独立思维) #18'
+  - 美国(独立思维) (122)
+  - 美国(独立思维) (25)
+  - '美国(独立思维) #174'
+  - 美国(独立思维) (22)
+  - '美国(独立思维) #4'
+  - 美国(独立思维) (14)
+  - 美国(独立思维) (23)
+  - '美国(独立思维) #168'
+  - 美国(独立思维) (7)
+  - '美国(独立思维) #13'
+  - 美国(独立思维) (85)
+  - '美国(独立思维) #69'
+  - 美国(独立思维) (32)
+  - 美国(独立思维) (21)
+  - 美国(独立思维) (69)
   type: select
 - interval: 300
   name: K40-Boot
   proxies:
-  - '美国(独立思维) #150'
-  - 美国(独立思维) (22)
-  - '美国(独立思维) #12'
-  - 美国(独立思维) (25)
-  - 美国(独立思维) (28)
-  - '美国(独立思维) #109'
-  - 美国(独立思维) (23)
-  - 美国(独立思维) (32)
-  - '美国(独立思维) #69'
-  - '美国(独立思维) #146'
-  - 美国(独立思维) (7)
-  - '美国(独立思维) #174'
-  - '美国(独立思维) #78'
-  - 美国(独立思维) (69)
-  - '美国(独立思维) #94'
-  - 意大利(独立思维)
-  - '美国(独立思维) #15'
-  - '美国(独立思维) #168'
-  - '美国(独立思维) #13'
-  - '美国(独立思维) #200'
-  - 美国(独立思维) (10)
-  - '美国(独立思维) #6'
-  - 美国(独立思维) (40)
-  - 美国(独立思维) (6)
-  - 美国(独立思维) (15)
-  - 新加坡(独立思维)
-  - 加拿大(独立思维) (5)
-  - 美国(独立思维) (14)
-  - 美国(独立思维) (19)
   - 美国(独立思维) (71)
-  - '美国(独立思维) #4'
+  - 美国(独立思维) (28)
+  - 美国(独立思维) (13)
+  - 意大利(独立思维)
+  - '美国(独立思维) #102'
+  - '美国(独立思维) #6'
+  - '美国(独立思维) #12'
+  - 加拿大(独立思维) (5)
+  - '美国(独立思维) #94'
+  - '美国(独立思维) #101'
+  - 美国(独立思维) (6)
+  - '美国(独立思维) #115'
+  - '美国(独立思维) #150'
   - 美国(独立思维) (5)
+  - '美国(独立思维) #109'
+  - '美国(独立思维) #15'
+  - 美国(独立思维) (19)
+  - 美国(独立思维) (15)
   - 美国(独立思维) (11)
+  - '新加坡(独立思维) #4'
+  - '美国(独立思维) #146'
+  - 美国(独立思维) (10)
+  - 美国(独立思维) (97)
+  - '美国(独立思维) #201'
+  - '美国(独立思维) #200'
+  - '美国(独立思维) #78'
+  - '美国(独立思维) #19'
+  - 美国(独立思维) (40)
+  - '美国(独立思维) #18'
+  - 美国(独立思维) (122)
+  - 美国(独立思维) (25)
+  - '美国(独立思维) #174'
+  - 美国(独立思维) (22)
+  - '美国(独立思维) #4'
+  - 美国(独立思维) (14)
+  - 美国(独立思维) (23)
+  - '美国(独立思维) #168'
+  - 美国(独立思维) (7)
+  - '美国(独立思维) #13'
+  - 美国(独立思维) (85)
+  - '美国(独立思维) #69'
+  - 美国(独立思维) (32)
+  - 美国(独立思维) (21)
+  - 美国(独立思维) (69)
   tolerance: 50
   type: url-test
   url: https://www.gstatic.com/generate_204
 - interval: 300
   name: K40-Backup
   proxies:
-  - '美国(独立思维) #150'
-  - 美国(独立思维) (22)
-  - '美国(独立思维) #12'
-  - 美国(独立思维) (25)
-  - 美国(独立思维) (28)
-  - '美国(独立思维) #109'
-  - 美国(独立思维) (23)
-  - 美国(独立思维) (32)
-  - '美国(独立思维) #69'
-  - '美国(独立思维) #146'
-  - 美国(独立思维) (7)
-  - '美国(独立思维) #174'
-  - '美国(独立思维) #78'
-  - 美国(独立思维) (69)
-  - '美国(独立思维) #94'
-  - 意大利(独立思维)
-  - '美国(独立思维) #15'
-  - '美国(独立思维) #168'
-  - '美国(独立思维) #13'
-  - '美国(独立思维) #200'
-  - 美国(独立思维) (10)
-  - '美国(独立思维) #6'
-  - 美国(独立思维) (40)
-  - 美国(独立思维) (6)
-  - 美国(独立思维) (15)
-  - 新加坡(独立思维)
-  - 加拿大(独立思维) (5)
-  - 美国(独立思维) (14)
-  - 美国(独立思维) (19)
   - 美国(独立思维) (71)
-  - '美国(独立思维) #4'
+  - 美国(独立思维) (28)
+  - 美国(独立思维) (13)
+  - 意大利(独立思维)
+  - '美国(独立思维) #102'
+  - '美国(独立思维) #6'
+  - '美国(独立思维) #12'
+  - 加拿大(独立思维) (5)
+  - '美国(独立思维) #94'
+  - '美国(独立思维) #101'
+  - 美国(独立思维) (6)
+  - '美国(独立思维) #115'
+  - '美国(独立思维) #150'
   - 美国(独立思维) (5)
+  - '美国(独立思维) #109'
+  - '美国(独立思维) #15'
+  - 美国(独立思维) (19)
+  - 美国(独立思维) (15)
   - 美国(独立思维) (11)
+  - '新加坡(独立思维) #4'
+  - '美国(独立思维) #146'
+  - 美国(独立思维) (10)
+  - 美国(独立思维) (97)
+  - '美国(独立思维) #201'
+  - '美国(独立思维) #200'
+  - '美国(独立思维) #78'
+  - '美国(独立思维) #19'
+  - 美国(独立思维) (40)
+  - '美国(独立思维) #18'
+  - 美国(独立思维) (122)
+  - 美国(独立思维) (25)
+  - '美国(独立思维) #174'
+  - 美国(独立思维) (22)
+  - '美国(独立思维) #4'
+  - 美国(独立思维) (14)
+  - 美国(独立思维) (23)
+  - '美国(独立思维) #168'
+  - 美国(独立思维) (7)
+  - '美国(独立思维) #13'
+  - 美国(独立思维) (85)
+  - '美国(独立思维) #69'
+  - 美国(独立思维) (32)
+  - 美国(独立思维) (21)
+  - 美国(独立思维) (69)
   tolerance: 50
   type: url-test
   url: https://www.gstatic.com/generate_204
